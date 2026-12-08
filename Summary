@@ -15,7 +15,7 @@ This project focuses on performing Exploratory Data Analysis (EDA) on the Zomato
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
+- google colab
 
 ## Analysis Performed
 
